@@ -2,6 +2,7 @@
 
 Versión web de la presentación, con vídeo de demostración. Todos los datos que aparecen son ficticios.
 
+- [Descargar en PDF](Seguimiento-Diario.pdf)
 - Avanzar: flecha derecha, espacio, clic o deslizar el dedo.
 - Retroceder: flecha izquierda.
 - Pantalla completa: tecla F. Índice de hojas: tecla O.
